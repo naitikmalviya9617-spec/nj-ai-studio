@@ -105,3 +105,82 @@ NJ AI STUDIO © 2026
 </html>
 
 HTML
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NJ AI Studio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d19;color:white;font-family:Arial,sans-serif}
+header{padding:20px;background:#111a2d;border-bottom:1px solid #26334d}
+h1{color:#75a5ff;margin:0}
+main{max-width:850px;margin:auto;padding:18px}
+.box{background:#131e33;border:1px solid #293b5b;border-radius:16px;padding:18px;margin:15px 0}
+label{display:block;margin:15px 0 7px}
+textarea,select{width:100%;padding:13px;border-radius:10px;background:#0a1324;color:white;border:1px solid #34496b;font-size:15px}
+textarea{height:120px;resize:vertical}
+button{width:100%;padding:15px;border:0;border-radius:10px;background:linear-gradient(90deg,#426ee9,#8856e8);color:white;font-weight:bold;font-size:16px;margin-top:18px}
+.small{color:#a5b2ca;font-size:13px;line-height:1.5}
+#status{color:#77dcb4;margin-top:12px}
+</style>
+</head>
+<body>
+<header>
+<h1> NJ AI STUDIO 🚀</h1>
+<p class="small">Your Personal AI Creator Platform</p>
+</header>
+<main>
+<div class="box">
+<h2>🎬 Text to Video</h2>
+<p class="small">Apni imagination ko video mein badalne ka workspace.</p>
+
+<label>Video Prompt</label>
+<textarea id="prompt" placeholder="Yahan apni video ki kahani likho..."></textarea>
+
+<label>Video Style</label>
+<select id="style">
+<option>3D Animation</option>
+<option>Realistic</option>
+<option>Cinematic</option>
+<option>Cartoon</option>
+</select>
+
+<label>Video Ratio</label>
+<select id="ratio">
+<option>9:16 - YouTube Shorts</option>
+<option>16:9 - YouTube Video</option>
+</select>
+
+<label>Video Duration</label>
+<select id="duration">
+<option>5 Seconds</option>
+<option>10 Seconds</option>
+<option>15 Seconds</option>
+</select>
+
+<button onclick="generate()">Generate Video</button>
+<p id="status"></p>
+</div>
+
+<div class="box">
+<h2>📁 My Projects</h2>
+<p class="small">Tumhare video projects yahan dikhaye jayenge.</p>
+<p id="project">Abhi koi project nahi hai.</p>
+</div>
+</main>
+<script>
+function generate(){
+ const prompt=document.getElementById("prompt").value.trim();
+ const status=document.getElementById("status");
+ if(!prompt){
+ status.textContent="Pehle video prompt likho.";
+ return;
+ }
+ status.textContent="Prompt taiyar hai! AI video engine abhi connect karna baaki hai.";
+}
+</script>
+</body>
+</html>
